@@ -1,6 +1,6 @@
 # To be honest, a lot of creations, whether they have feelings or not, are just created by AI in an instant.
 
-> **Category**: Ideas | **Date**: 2026-12-24
+> **Category**: CORE_PROTOCOL | **Date**: 2026-12-24
 
 ---
 
